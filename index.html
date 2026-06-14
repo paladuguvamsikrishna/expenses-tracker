@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense Tracker</title>
+
+    <link rel="stylesheet" href="styleapp.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>💰 Expense Tracker</h1>
+
+        <p class="subtitle">
+            Manage your expenses smartly
+        </p>
+
+        <!-- Add Expense Form -->
+        <div class="card">
+
+            <input
+                type="number"
+                id="amount"
+                placeholder="💵 Enter Amount"
+            >
+
+            <input
+                type="text"
+                id="category"
+                placeholder="📂 Enter Category"
+            >
+
+            <button onclick="addExpense()">
+                Add Expense
+            </button>
+
+        </div>
+
+        <!-- Dashboard -->
+        <div class="dashboard">
+
+            <div class="box">
+                <h3>Total Spending</h3>
+                <h2>
+                    ₹<span id="total">0</span>
+                </h2>
+            </div>
+
+            <div class="box">
+                <h3>Total Items</h3>
+                <h2 id="count">0</h2>
+            </div>
+
+        </div>
+
+        <!-- Expense History -->
+        <div class="card">
+
+            <h2>Expense History</h2>
+
+            <ul id="expenseList">
+
+            </ul>
+
+        </div>
+
+        <!-- Category Summary -->
+        <div class="card">
+
+            <h2>Category Summary</h2>
+
+            <div id="categoryList">
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
